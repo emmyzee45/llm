@@ -1,1 +1,1 @@
-function calculateTotal(price, tax) { return price * 1.05; }
+function calculateTotal(price, tax) { return price * 1.05; };
